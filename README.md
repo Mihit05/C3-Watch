@@ -43,3 +43,5 @@ C3Watch/
 │   └── ui.cpp            # 24 FPS 3D carousel, clock, fluid battery & auto-brightness
 ├── Hardware/             # KiCad schematic & PCB files
 └── WatchServer.html      # Web Bluetooth companion dashboard
+# C3-Watch
+Low-power Seeed XIAO ESP32-C3 smartwatch with a 24 FPS 3D-carousel OLED UI, duty-cycled MAX30102 HR/SpO2, MPU6050 raise-to-wake &amp; step counter, BH1750 auto-brightness, and a BLE Web App dashboard.
